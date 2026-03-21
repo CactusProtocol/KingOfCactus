@@ -1,0 +1,105 @@
+COPYRIGHT NOTICE
+
+Copyright 2025-2026 Cactus Protocol. All rights reserved.
+
+Application: King of Cactus
+Publisher: Cactus Protocol
+Website: https://cactusprotocol.com
+Contact: contact@cactusprotocol.com
+
+OWNERSHIP
+
+All content, design, code, graphics, logos, trademarks, trade names, service marks,
+and other intellectual property displayed in or related to the King of Cactus
+decentralized application (dApp) are the exclusive property of Cactus Protocol,
+unless otherwise stated.
+
+This includes, but is not limited to:
+
+  - The King of Cactus name and brand identity
+  - All visual assets, including logos, icons, illustrations, and UI elements
+  - Frontend and backend application source code
+  - Smart contract code deployed on the Solana blockchain
+  - Game mechanics, algorithms, and business logic
+  - Documentation, marketing materials, and written content
+
+ON-CHAIN ASSETS
+
+The following on-chain assets are owned and operated by Cactus Protocol:
+
+  Solana Smart Contract (Program ID):
+    97m5WXCZi75MBCwoJEHoop9VsxkSpvuYfJYMisDSnqaj
+
+  Oracle and Token Distribution Wallet:
+    3S1BXXYU1FQuFMiNMDCLG7mj8cb3At9hXSdm7XupDUQv
+
+  Development Fee Wallet:
+    DwEtoD1Y1yPn6TL6mDgh5LLrMf11J76MqMLxMCyN7YDS
+
+  Global Jackpot Program Derived Address (PDA):
+    2wtx8tftM5DjZdaNTuqwtFXutNdkp3Q5M17nKxnvNL4J
+
+PROTECTED WORKS
+
+The following elements are protected under applicable intellectual property laws:
+
+  1. Software: The King of Cactus application, including all smart contract code,
+     server-side logic, client-side interfaces, and associated libraries, is
+     proprietary software. Unauthorized reproduction, distribution, or modification
+     is strictly prohibited.
+
+  2. Trademarks: "King of Cactus", "Cactus Protocol", and associated logos and
+     visual identities are trademarks of Cactus Protocol. Use of these marks
+     without prior written consent is prohibited.
+
+  3. Trade Secrets: Game mechanics, anti-bot algorithms (Sniper Bot Protection),
+     oracle verification systems, and VRF integration methods constitute trade
+     secrets of Cactus Protocol.
+
+  4. Database Rights: All databases, user data structures, leaderboard data, and
+     round history maintained by the Application are protected.
+
+THIRD-PARTY CONTENT
+
+The Application may integrate with or reference third-party technologies, including:
+
+  - Solana blockchain and associated protocols
+  - SPL Token standards
+  - Third-party SPL tokens displayed in Partner Jackpot pools
+
+Such third-party content remains the property of their respective owners. Cactus
+Protocol makes no claim of ownership over third-party trademarks, tokens, or
+technologies.
+
+PERMITTED USE
+
+Users of the King of Cactus application are granted a limited, non-exclusive license
+to interact with the Application as described in the accompanying License Agreement.
+No ownership or intellectual property rights are transferred to the User.
+
+ENFORCEMENT
+
+Cactus Protocol actively monitors and enforces its intellectual property rights.
+Unauthorized use of any protected material may result in legal action under
+applicable law.
+
+DMCA / TAKEDOWN REQUESTS
+
+If you believe any content on the Application infringes upon your intellectual
+property rights, please contact us at:
+
+  Email: contact@cactusprotocol.com
+
+Please include:
+  - A description of the copyrighted work claimed to have been infringed
+  - Identification of the infringing material and its location
+  - Your contact information
+  - A statement of good faith belief that the use is not authorized
+  - A statement under penalty of perjury that the information is accurate
+
+RESERVATION OF RIGHTS
+
+Cactus Protocol reserves all rights not expressly granted in the accompanying
+License Agreement. No implied licenses are granted by this Copyright Notice.
+
+Copyright 2025-2026 Cactus Protocol. All rights reserved.

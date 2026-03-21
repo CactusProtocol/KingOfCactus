@@ -1,0 +1,156 @@
+KING OF CACTUS SOFTWARE LICENSE AGREEMENT
+
+Effective Date: March 21, 2026
+Version: 1.0
+
+1. PARTIES
+
+This Software License Agreement ("Agreement") is entered into by and between:
+
+Licensor: Cactus Protocol ("Company", "we", "us", or "our")
+Website: https://cactusprotocol.com
+Contact: contact@cactusprotocol.com
+
+2. DEFINITIONS
+
+"Application" means the King of Cactus decentralized application (dApp), including
+all associated smart contracts, frontend interfaces, backend services, and related
+software components.
+
+"Smart Contract" means the on-chain Solana program deployed at the following address:
+  Program ID: 97m5WXCZi75MBCwoJEHoop9VsxkSpvuYfJYMisDSnqaj
+
+"Oracle Wallet" means the wallet address responsible for transaction signing and
+token distribution:
+  Address: 3S1BXXYU1FQuFMiNMDCLG7mj8cb3At9hXSdm7XupDUQv
+
+"Development Wallet" means the wallet receiving the development fee allocation:
+  Address: DwEtoD1Y1yPn6TL6mDgh5LLrMf11J76MqMLxMCyN7YDS
+
+"User" means any individual or entity that accesses or interacts with the Application.
+
+3. GRANT OF LICENSE
+
+Subject to the terms and conditions of this Agreement, Cactus Protocol grants Users
+a limited, non-exclusive, non-transferable, revocable license to:
+
+  a) Access and interact with the Application through supported web browsers and
+     Solana-compatible wallets;
+  b) Participate in game rounds on the Solana blockchain via the Application;
+  c) Receive SOL and SPL token distributions as determined by the smart contract logic.
+
+4. RESTRICTIONS
+
+Users shall NOT:
+
+  a) Copy, modify, adapt, translate, reverse engineer, decompile, disassemble, or
+     create derivative works based on the Application source code or smart contracts;
+  b) Attempt to exploit, manipulate, or interfere with the smart contract, oracle
+     systems, or random number generation mechanisms;
+  c) Use automated scripts, bots, or other software to interact with the Application
+     in an unauthorized manner;
+  d) Circumvent or attempt to circumvent any security measures, including but not
+     limited to the Sniper Bot Protection system and visual verification system;
+  e) Use the Application for money laundering, terrorist financing, or any other
+     illegal activity;
+  f) Sublicense, sell, resell, transfer, assign, distribute, or otherwise
+     commercially exploit or make available to any third party the Application.
+
+5. INTELLECTUAL PROPERTY
+
+  a) All rights, title, and interest in and to the Application, including all
+     intellectual property rights, are and shall remain the exclusive property of
+     Cactus Protocol.
+  b) The King of Cactus name, logo, and all related names, logos, product and
+     service names, designs, and slogans are trademarks of Cactus Protocol.
+  c) The smart contract code deployed on the Solana blockchain is proprietary
+     software owned by Cactus Protocol.
+
+6. ON-CHAIN TRANSPARENCY
+
+The following on-chain components are publicly verifiable on the Solana blockchain:
+
+  a) Smart Contract Program: 97m5WXCZi75MBCwoJEHoop9VsxkSpvuYfJYMisDSnqaj
+  b) Oracle/Distribution Wallet: 3S1BXXYU1FQuFMiNMDCLG7mj8cb3At9hXSdm7XupDUQv
+  c) Development Wallet: DwEtoD1Y1yPn6TL6mDgh5LLrMf11J76MqMLxMCyN7YDS
+  d) Global Jackpot PDA: 2wtx8tftM5DjZdaNTuqwtFXutNdkp3Q5M17nKxnvNL4J
+
+All transactions executed by the Application are recorded immutably on the Solana
+blockchain and can be independently verified by any party using a Solana block
+explorer.
+
+7. FUND DISTRIBUTION MODEL
+
+The Application operates with the following transparent distribution model:
+
+  Entry Deposits:
+    - 95% allocated to the Round Prize Pool
+    - 3% allocated to the Global Jackpot Pool
+    - 2% allocated to platform operations (Cold Wallet)
+
+  Round End Distribution:
+    - 80% to the Current King (round winner)
+    - 15% to the Previous King (runner-up)
+    - 3% to the Global Jackpot Pool
+    - 2% to the Development Wallet
+
+  All distributions are executed automatically by the smart contract with oracle
+  verification using Ed25519 signatures.
+
+8. DISCLAIMER OF WARRANTIES
+
+THE APPLICATION IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. CACTUS
+PROTOCOL DOES NOT WARRANT THAT THE APPLICATION WILL BE UNINTERRUPTED, TIMELY,
+SECURE, OR ERROR-FREE.
+
+9. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL CACTUS PROTOCOL BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING WITHOUT LIMITATION, LOSS OF PROFITS,
+DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM:
+
+  a) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE APPLICATION;
+  b) ANY CONDUCT OR CONTENT OF ANY THIRD PARTY ON THE APPLICATION;
+  c) UNAUTHORIZED ACCESS, USE, OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT;
+  d) FLUCTUATIONS IN THE VALUE OF SOL, SPL TOKENS, OR ANY CRYPTOCURRENCY;
+  e) NETWORK CONGESTION, BLOCKCHAIN FAILURES, OR SMART CONTRACT VULNERABILITIES.
+
+10. BLOCKCHAIN RISKS
+
+Users acknowledge and accept the following risks:
+
+  a) Transactions on the Solana blockchain are irreversible;
+  b) Cryptocurrency values are volatile and may fluctuate significantly;
+  c) Network congestion may cause transaction delays or failures;
+  d) Smart contracts, while audited, may contain undiscovered vulnerabilities;
+  e) Regulatory changes may affect the legality or availability of the Application
+     in certain jurisdictions.
+
+11. GOVERNING LAW
+
+This Agreement shall be governed by and construed in accordance with applicable
+international law. Any disputes arising under this Agreement shall be resolved
+through binding arbitration.
+
+12. TERMINATION
+
+Cactus Protocol reserves the right to terminate or suspend access to the Application
+at any time, without prior notice or liability, for any reason, including breach of
+this Agreement.
+
+13. AMENDMENTS
+
+Cactus Protocol reserves the right to modify this Agreement at any time. Changes
+will be effective immediately upon posting the updated Agreement. Continued use of
+the Application after changes constitutes acceptance of the modified terms.
+
+14. CONTACT
+
+For questions regarding this License Agreement:
+  Email: contact@cactusprotocol.com
+  Website: https://cactusprotocol.com
+  Social: https://x.com/Cactus_Protocol
+
+Copyright 2025-2026 Cactus Protocol. All rights reserved.

@@ -1,0 +1,292 @@
+PRIVACY POLICY
+
+King of Cactus - Decentralized Application (dApp)
+
+Effective Date: March 21, 2026
+Last Updated: March 21, 2026
+Version: 1.0
+
+Operated by: Cactus Protocol
+Website: https://cactusprotocol.com
+Contact: contact@cactusprotocol.com
+
+This Privacy Policy describes how Cactus Protocol ("Company", "we", "us", or "our")
+collects, uses, and protects information when you use the King of Cactus
+decentralized application ("Application" or "dApp").
+
+TABLE OF CONTENTS
+
+  1. Introduction
+  2. Information We Collect
+  3. How We Use Your Information
+  4. On-Chain Data and Blockchain Transparency
+  5. Data Storage and Security
+  6. Cookies and Tracking Technologies
+  7. Third-Party Services
+  8. Data Retention
+  9. Your Rights
+  10. Children's Privacy
+  11. International Data Transfers
+  12. Changes to This Policy
+  13. Contact Us
+
+1. INTRODUCTION
+
+King of Cactus is a decentralized application built on the Solana blockchain. We are
+committed to protecting your privacy and ensuring transparency in how data is handled
+both on-chain and off-chain.
+
+Due to the nature of blockchain technology, certain interactions with the Application
+result in permanent, publicly visible records on the Solana blockchain. This Privacy
+Policy explains what data is recorded, where, and how.
+
+Smart Contract Address: 97m5WXCZi75MBCwoJEHoop9VsxkSpvuYfJYMisDSnqaj
+Oracle/Distribution Wallet: 3S1BXXYU1FQuFMiNMDCLG7mj8cb3At9hXSdm7XupDUQv
+Development Wallet: DwEtoD1Y1yPn6TL6mDgh5LLrMf11J76MqMLxMCyN7YDS
+
+2. INFORMATION WE COLLECT
+
+2.1 Information You Provide Directly
+
+  We do NOT require account creation, email registration, or personal identification
+  to use the Application. The Application operates on a wallet-based authentication
+  model.
+
+2.2 Wallet Information (Pseudonymous)
+
+  When you connect your Solana wallet, we collect:
+    - Your public wallet address (e.g., a Solana base58-encoded public key)
+    - Transaction signatures related to game entries
+
+  Your public wallet address is a pseudonymous identifier. We do not collect or store
+  private keys, seed phrases, or wallet passwords.
+
+2.3 Gameplay Data
+
+  During your interaction with the Application, we collect:
+    - Game entry timestamps
+    - Round participation history
+    - King status changes
+    - XP (Experience Points) earned during Season events
+    - Referral relationships (which wallet referred which wallet)
+
+2.4 Technical Data
+
+  We may automatically collect:
+    - IP address (for rate limiting and abuse prevention only; not stored long-term)
+    - Browser type and version
+    - Device type (mobile, desktop)
+    - General geographic region (country-level, derived from IP)
+
+  We do NOT collect:
+    - Full names or legal identities
+    - Email addresses
+    - Phone numbers
+    - Physical addresses
+    - Government-issued identification
+    - Financial account information (bank accounts, credit cards)
+    - Biometric data
+
+3. HOW WE USE YOUR INFORMATION
+
+We use collected information for the following purposes:
+
+  a) Game Operations: To process game entries, determine round winners, distribute
+     prizes, and maintain leaderboards.
+
+  b) Security and Anti-Fraud: To detect and prevent bot activity, transaction
+     manipulation, and other forms of abuse through our Sniper Bot Protection system.
+
+  c) XP and Season Tracking: To calculate Experience Points, maintain Season
+     leaderboards, and process referral bonuses.
+
+  d) Hourly Jackpot Eligibility: To determine which wallets are eligible for the
+     hourly jackpot draw based on recent activity.
+
+  e) Service Improvement: To analyze aggregate, anonymized usage patterns to improve
+     the Application's performance, reliability, and user experience.
+
+  f) Legal Compliance: To comply with applicable laws and regulations, and to respond
+     to lawful requests from public authorities.
+
+We do NOT:
+  - Sell your data to third parties
+  - Use your data for targeted advertising
+  - Share personally identifiable information with marketing partners
+  - Create behavioral profiles for advertising purposes
+
+4. ON-CHAIN DATA AND BLOCKCHAIN TRANSPARENCY
+
+4.1 Public Blockchain Records
+
+The following data is recorded on the Solana blockchain and is permanently and
+publicly accessible:
+
+  - Your wallet address participating in game rounds
+  - SOL and SPL token transfer amounts
+  - Transaction signatures and timestamps
+  - Smart contract interaction records
+  - Prize distribution transactions
+
+4.2 Immutability Notice
+
+Data recorded on the Solana blockchain is immutable and cannot be modified, deleted,
+or removed by Cactus Protocol or any other party. This is an inherent characteristic
+of blockchain technology. By using the Application, you acknowledge and consent to
+the permanent, public nature of on-chain data.
+
+4.3 On-Chain Wallet Addresses
+
+The following wallets are operated by Cactus Protocol and their transaction histories
+are publicly verifiable:
+
+  Smart Contract: 97m5WXCZi75MBCwoJEHoop9VsxkSpvuYfJYMisDSnqaj
+  Oracle/Distribution: 3S1BXXYU1FQuFMiNMDCLG7mj8cb3At9hXSdm7XupDUQv
+  Development Wallet: DwEtoD1Y1yPn6TL6mDgh5LLrMf11J76MqMLxMCyN7YDS
+  Global Jackpot PDA: 2wtx8tftM5DjZdaNTuqwtFXutNdkp3Q5M17nKxnvNL4J
+
+5. DATA STORAGE AND SECURITY
+
+5.1 Off-Chain Data
+
+Off-chain data (gameplay statistics, leaderboards, XP records) is stored on secure
+servers with the following protections:
+
+  - Encrypted database connections (TLS/SSL)
+  - Access controls and authentication for administrative functions
+  - Regular security reviews and updates
+  - Environment variable encryption for sensitive configuration
+
+5.2 Wallet Security
+
+  - We never store, access, or transmit your private keys or seed phrases
+  - Wallet connection is handled entirely by your wallet provider (e.g., Phantom,
+    Solflare, Backpack, or Solana Mobile Seeker)
+  - Transaction signing occurs locally on your device through your wallet application
+  - Oracle signatures use Ed25519 cryptographic verification
+
+5.3 Admin Access
+
+Administrative functions are protected by:
+  - Session-based authentication tokens
+  - Confirmation codes for critical operations
+  - Maintenance mode controls for emergency situations
+
+6. COOKIES AND TRACKING TECHNOLOGIES
+
+6.1 What We Use
+
+  - localStorage: To store user preferences (theme, mute state), referral codes,
+    and pending transaction recovery data
+  - Session tokens: For administrative access only
+
+6.2 What We Do NOT Use
+
+  - Third-party advertising cookies
+  - Social media tracking pixels
+  - Cross-site tracking technologies
+  - Analytics services that identify individual users
+
+7. THIRD-PARTY SERVICES
+
+7.1 Solana Blockchain
+
+The Application interacts with the Solana blockchain network. Solana is a public,
+decentralized network not controlled by Cactus Protocol. Please refer to Solana's
+documentation for information about how the network handles data.
+
+7.2 RPC Providers
+
+The Application connects to Solana through RPC (Remote Procedure Call) providers to
+submit and read blockchain transactions. RPC providers may log IP addresses and
+request metadata according to their own privacy policies.
+
+7.3 Wallet Providers
+
+Your Solana wallet application (Phantom, Solflare, Backpack, Solana Mobile Seeker,
+etc.) is a third-party service with its own privacy policy. We recommend reviewing
+your wallet provider's privacy practices.
+
+7.4 Partner Token Projects
+
+Partner Jackpots may feature SPL tokens from third-party projects. These projects
+are independent entities with their own privacy policies. Cactus Protocol is not
+responsible for the privacy practices of partner token projects.
+
+8. DATA RETENTION
+
+8.1 On-Chain Data
+
+Blockchain data is retained permanently and immutably on the Solana network. This
+data cannot be deleted by any party.
+
+8.2 Off-Chain Data
+
+  - Active gameplay data: Retained for the duration of the current Season
+  - Round history: Retained for historical record and leaderboard integrity
+  - XP and leaderboard data: Retained for the duration of the relevant Season and
+    a reasonable period thereafter
+  - Referral data: Retained as long as the referral program is active
+  - Technical logs (IP addresses): Automatically purged within 30 days
+
+8.3 Data Deletion Requests
+
+Due to the pseudonymous nature of wallet-based authentication, we cannot verify
+ownership of specific wallet addresses for deletion requests. Off-chain data
+associated with a wallet address can be anonymized upon verified request. On-chain
+data cannot be modified or deleted.
+
+9. YOUR RIGHTS
+
+Depending on your jurisdiction, you may have the following rights:
+
+  a) Right to Access: Request information about what data we hold associated with
+     your wallet address.
+
+  b) Right to Rectification: Request correction of inaccurate off-chain data.
+
+  c) Right to Erasure: Request deletion of off-chain data, subject to the
+     limitations described in Section 8.3.
+
+  d) Right to Restriction: Request that we limit processing of your data.
+
+  e) Right to Data Portability: On-chain data is inherently portable and publicly
+     accessible. Off-chain data can be exported upon request.
+
+  f) Right to Object: Object to processing of your data for specific purposes.
+
+To exercise any of these rights, contact us at contact@cactusprotocol.com with your
+wallet address and the specific request.
+
+10. CHILDREN'S PRIVACY
+
+The Application is not intended for individuals under the age of 18. We do not
+knowingly collect data from minors. If you believe a minor has used the Application,
+please contact us at contact@cactusprotocol.com.
+
+11. INTERNATIONAL DATA TRANSFERS
+
+The Application is accessible globally. By using the Application, you acknowledge
+that your data may be processed in jurisdictions with different data protection laws
+than your own. We implement appropriate safeguards to protect your data regardless
+of where it is processed.
+
+12. CHANGES TO THIS POLICY
+
+We may update this Privacy Policy from time to time. Changes will be posted on our
+website at https://cactusprotocol.com with an updated "Last Updated" date. Material
+changes will be communicated through the Application interface. Continued use of the
+Application after changes constitutes acceptance of the updated Privacy Policy.
+
+13. CONTACT US
+
+For questions, concerns, or requests regarding this Privacy Policy:
+
+  Email: contact@cactusprotocol.com
+  Website: https://cactusprotocol.com
+  Social: https://x.com/Cactus_Protocol
+
+For urgent privacy-related matters, please include "PRIVACY" in your email subject
+line for prioritized handling.
+
+Copyright 2025-2026 Cactus Protocol. All rights reserved.
